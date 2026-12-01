@@ -2,12 +2,12 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ChapterSignature from '../components/ChapterSignature.astro';
 import egLogo from '../assets/eg-logo.svg';
-import departure from '../assets/Sokolov-2_Nano Banana 2.1_2026-11-06_19-27-59.png';
-import learn from '../assets/Sokolov-2_Nano Banana 2.1_2026-11-06_19-33-37.png';
-import build from '../assets/Sokolov-2_Nano Banana 2.1_2026-11-06_19-41-19.png';
-import ascent from '../assets/Sokolov-2_Nano Banana 2.1_2026-11-06_19-53-19.png';
-import cycling from '../assets/Sokolov-2_Nano Banana 2.1_2026-11-06_19-57-23.png';
-import meeting from '../assets/Sokolov-2_Nano Banana 2.1_2026-11-06_20-19-01.png';
+import departure from '../assets/journey/start.webp';
+import learn from '../assets/journey/curiosity.webp';
+import build from '../assets/journey/creation.webp';
+import ascent from '../assets/journey/ascent.webp';
+import cycling from '../assets/journey/momentum.webp';
+import meeting from '../assets/journey/conversation.webp';
 
 const chapters = [
   {
@@ -17,7 +17,6 @@ const chapters = [
       'Бизнес-архитектор, инвестор, эксперт по AI и цифровой трансформации',
       'Любопытство помогает мне находить закономерности, разбираться в сложных системах и видеть возможности для их развития.',
     ],
-    ground: '#d7e4ea',
   },
   {
     id: 'curiosity', name: 'Любопытство', image: learn, alt: 'Персонаж сидит на каменной ступени и изучает чертёж',
@@ -25,7 +24,6 @@ const chapters = [
     paragraphs: [
       'Выстраиваю архитектуру компаний и определяю, как AI повышает производительность, сокращает затраты и создает новые возможности для компаний с оборотом от 2 млрд ₽.',
     ],
-    ground: '#d5dfe7',
   },
   {
     id: 'creation', name: 'Созидание', image: build, alt: 'Евгений собирает модель моста на каменном рабочем столе',
@@ -35,7 +33,6 @@ const chapters = [
       'Цифровизация Росстата с бюджетом 2+ млрд ₽.',
       'Модератор и эксперт бизнес-школы Сколково. Собственные курсы в МАИ, МГУ и РАНХиГС.',
     ],
-    ground: '#dbe5e5',
   },
   {
     id: 'ascent', name: 'Подъём', image: ascent, alt: 'Персонаж с рюкзаком и треккинговой палкой поднимается по крутому горному склону',
@@ -44,7 +41,7 @@ const chapters = [
       'Основал DT-Team и вместе с командой работаю над задачами цифрового развития и трансформации компаний.',
       'Партнер Lithium.',
     ],
-    link: 'Открыть DT-Team', href: 'https://dt-team.ru/', ground: '#d4dfe9',
+    link: 'Открыть DT-Team', href: 'https://dt-team.ru/',
   },
   {
     id: 'momentum', name: 'Движение', image: cycling, alt: 'Персонаж едет на бирюзовом велосипеде по холмистой дороге',
@@ -54,7 +51,6 @@ const chapters = [
       'Инвестирую в технологические проекты, провожу M&A сделки.',
       'Среди проектов: GPUAudio, Base-Track, XDAO и AL-Technologies.',
     ],
-    ground: '#dce7ec',
   },
   {
     id: 'conversation', name: 'Знакомство', image: meeting, alt: 'Персонаж с чашкой кофе на каменной скамье под оливковым деревом; рядом свободное место',
@@ -63,7 +59,6 @@ const chapters = [
       'Обсудить трансформацию вашей компании: <a href="https://t.me/GrigorevEugene" target="_blank" rel="noopener noreferrer">написать в Telegram</a>.',
       'Пригласить спикером на мероприятие: <a href="https://t.me/GrigorevEugene" target="_blank" rel="noopener noreferrer">заполнить бриф</a>.',
     ],
-    ground: '#d2dde5',
   },
 ];
 ---
@@ -77,7 +72,7 @@ const chapters = [
     <div class="journey scene is-rest" data-scene="journey" aria-label="Путь Евгения Григорьева">
       <div class="journey-stage">
         {chapters.map((chapter, index) => (
-          <section id={chapter.id} class={`chapter chapter--${chapter.id}`} style={`--chapter-ground: ${chapter.ground}`} aria-labelledby={`${chapter.id}-title`} data-chapter={index}>
+          <section id={chapter.id} class={`chapter chapter--${chapter.id}`} aria-labelledby={`${chapter.id}-title`} data-chapter={index}>
             <ChapterSignature />
             <div class="chapter-copy">
               {index === 0

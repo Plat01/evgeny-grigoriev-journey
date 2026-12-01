@@ -40,7 +40,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .chapter-menu nav { position: absolute; right: -24px; top: 52px; padding: 20px 28px; background: #f7f9f5; width: 230px; }
 .chapter-menu nav a { display: flex; }
 .site-header a:hover, summary:hover, .chapter-footer a:hover { color: var(--accent); text-decoration: underline; }
-.chapter { position: relative; min-height: 100svh; background: var(--chapter-ground); overflow: clip; display: flex; align-items: center; padding: 110px var(--gutter) 100px; isolation: isolate; }
+.chapter { position: relative; min-height: 100svh; overflow: clip; display: flex; align-items: center; padding: 110px var(--gutter) 100px; isolation: isolate; }
 .chapter-masthead { position: absolute; top: 22px; left: calc(var(--gutter) + 168px); right: var(--gutter); height: 98px; display: flex; align-items: flex-start; justify-content: space-between; gap: 40px; z-index: 4; }
 .chapter-logos { display: flex; align-items: center; gap: clamp(20px, 1.8vw, 32px); padding-top: 13px; min-width: 0; }
 .organization-logo { display: block; flex: 0 1 auto; min-width: 0; height: 28px; object-fit: contain; }
@@ -115,7 +115,7 @@ html.journey-active .site-header { position: fixed; }
     height: clamp(150px, 24svh, 210px);
     z-index: 1;
     pointer-events: none;
-    background: linear-gradient(to bottom, transparent, var(--chapter-ground) 88%);
+    background: linear-gradient(to bottom, transparent, var(--ground) 88%);
     -webkit-backdrop-filter: blur(14px);
     backdrop-filter: blur(14px);
     -webkit-mask-image: linear-gradient(to bottom, transparent, #000 75%);
@@ -128,7 +128,7 @@ html.journey-active .site-header { position: fixed; }
     inset: -8px calc(-1 * var(--gutter)) -32px;
     z-index: -1;
     pointer-events: none;
-    background: linear-gradient(to bottom, var(--chapter-ground) calc(100% - 32px), transparent);
+    background: linear-gradient(to bottom, var(--ground) calc(100% - 32px), transparent);
   }
   .journey-controls, .journey.is-live .chapter-footer { background: transparent; }
 }
