@@ -29,6 +29,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .site-header a, .chapter-menu summary { display: inline-flex; min-height: 44px; align-items: center; text-decoration: none; font-size: var(--type-body); }
 .wordmark { flex-shrink: 0; }
 .wordmark img { display: block; width: 64px; height: auto; }
+@media (min-width: 1001px) {
+  .wordmark img { width: 72px; }
+}
 .header-actions { display: flex; align-items: center; gap: 40px; }
 .chapter-menu { position: relative; }
 .chapter-menu summary { cursor: pointer; list-style: none; }

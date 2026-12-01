@@ -1,4 +1,8 @@
-# EG logo — 28.10.2026
+# Логотип Евгения Григорьева
+
+Текущий логотип в `src/assets/eg-logo.svg` экспортирован из `assets/logotips/EG_logo.pdf` командой `pdftocairo -svg`. Поля листа убраны через `viewBox`, исходные контуры и цвет сохранены. Этот SVG используется в шапке сайта и как favicon.
+
+## Предыдущая версия — 28.10.2026
 
 Source: user attachment `photo_2026-10-28_13-35-39.jpg`, preserved as `assets/eg-logo-original.jpg`.
 Final asset: `src/assets/eg-logo.svg`. The original JPEG is embedded as a luminance mask; its contours are preserved, black becomes transparent, and the letters use the site's ink #233d40. A small linear transfer removes JPEG noise on the black background. SVG is a self-contained wrapper around the original bitmap, not a vector tracing.
