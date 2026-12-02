@@ -66,6 +66,7 @@ h1:focus, h2:focus { outline: none; }
 .text-link--primary:hover { background: var(--accent); color: #fff; }
 .chapter-art { position: absolute; width: 87%; right: -29%; bottom: 5%; z-index: 1; pointer-events: none; }
 .chapter-art img { display: block; width: 100%; height: auto; }
+.chapter--conversation .chapter-art img { translate: 0 -16px; }
 .chapter-footer { position: absolute; bottom: 78px; left: var(--gutter); right: var(--gutter); display: flex; align-items: center; flex-wrap: wrap; gap: 0 28px; font-size: var(--type-body); line-height: 1.5; z-index: 3; }
 .chapter-footer a { min-height: 44px; display: flex; align-items: center; }
 .journey-stage { position: relative; }
