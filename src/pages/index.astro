@@ -1,17 +1,12 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ChapterSignature from '../components/ChapterSignature.astro';
+import SceneImage from '../components/SceneImage.astro';
 import egLogo from '../assets/eg-logo.svg';
-import departure from '../assets/journey/start.webp';
-import learn from '../assets/journey/curiosity.webp';
-import build from '../assets/journey/creation.webp';
-import ascent from '../assets/journey/ascent.webp';
-import cycling from '../assets/journey/momentum.webp';
-import meeting from '../assets/journey/conversation.webp';
 
 const chapters = [
   {
-    id: 'start', name: 'Начало', image: departure, alt: 'Евгений шагает по извилистой каменной тропе',
+    id: 'start', name: 'Начало', alt: 'Евгений шагает по извилистой каменной тропе',
     title: 'Я Евгений Григорьев',
     paragraphs: [
       'Бизнес-архитектор, инвестор, эксперт по AI и цифровой трансформации',
@@ -19,14 +14,14 @@ const chapters = [
     ],
   },
   {
-    id: 'curiosity', name: 'Любопытство', image: learn, alt: 'Персонаж сидит на каменной ступени и изучает чертёж',
+    id: 'curiosity', name: 'Любопытство', alt: 'Персонаж сидит на каменной ступени и изучает чертёж',
     title: 'Вижу систему. Запускаю изменения',
     paragraphs: [
       'Выстраиваю архитектуру компаний и определяю, как AI повышает производительность, сокращает затраты и создает новые возможности для компаний с оборотом от 2 млрд ₽.',
     ],
   },
   {
-    id: 'creation', name: 'Созидание', image: build, alt: 'Евгений собирает модель моста на каменном рабочем столе',
+    id: 'creation', name: 'Созидание', alt: 'Евгений собирает модель моста на каменном рабочем столе',
     title: 'Идеям нужны живые проекты',
     paragraphs: [
       '30+ кейсов трансформации компаний.',
@@ -35,7 +30,7 @@ const chapters = [
     ],
   },
   {
-    id: 'ascent', name: 'Подъём', image: ascent, alt: 'Персонаж с рюкзаком и треккинговой палкой поднимается по крутому горному склону',
+    id: 'ascent', name: 'Подъём', alt: 'Персонаж с рюкзаком и треккинговой палкой поднимается по крутому горному склону',
     title: 'Большое шаг за шагом.',
     paragraphs: [
       'Основал DT-Team и вместе с командой работаю над задачами цифрового развития и трансформации компаний.',
@@ -44,7 +39,7 @@ const chapters = [
     link: 'Открыть DT-Team', href: 'https://dt-team.ru/',
   },
   {
-    id: 'momentum', name: 'Движение', image: cycling, alt: 'Персонаж едет на бирюзовом велосипеде по холмистой дороге',
+    id: 'momentum', name: 'Движение', alt: 'Персонаж едет на бирюзовом велосипеде по холмистой дороге',
     title: 'Любопытство помогает идеям расти',
     paragraphs: [
       'Партнер FriendlyFC',
@@ -53,7 +48,7 @@ const chapters = [
     ],
   },
   {
-    id: 'conversation', name: 'Знакомство', image: meeting, alt: 'Персонаж с чашкой кофе на каменной скамье под оливковым деревом; рядом свободное место',
+    id: 'conversation', name: 'Знакомство', alt: 'Персонаж с чашкой кофе на каменной скамье под оливковым деревом; рядом свободное место',
     title: 'Мир полон идей',
     paragraphs: [
       'Обсудить трансформацию вашей компании: <a href="https://t.me/GrigorevEugene" target="_blank" rel="noopener noreferrer">написать в Telegram</a>.',
@@ -84,7 +79,7 @@ const chapters = [
               {chapter.link && <a class="text-link" href={chapter.href} target="_blank" rel="noopener noreferrer">{chapter.link}</a>}
             </div>
             <figure class="chapter-art">
-              <img src={chapter.image.src} width={chapter.image.width} height={chapter.image.height} alt={chapter.alt} loading="eager" fetchpriority={index === 0 ? 'high' : 'auto'} decoding="async" />
+              <SceneImage name={chapter.id} alt={chapter.alt} first={index === 0} />
             </figure>
             {index === chapters.length - 1 && (
               <footer class="chapter-footer">

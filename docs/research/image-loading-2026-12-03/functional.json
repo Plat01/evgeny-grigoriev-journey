@@ -1,0 +1,1952 @@
+{
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/158.0.8127.88",
+    "revision": "@0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "jsVersion": "15.8.62.31"
+  },
+  "url": "http://localhost:4335/evgeny-grigoriev-journey/",
+  "results": [
+    {
+      "test": "navigation",
+      "width": 390,
+      "before": {
+        "hash": "",
+        "live": true,
+        "current": "#start",
+        "scroll": 0,
+        "overflow": false,
+        "images": [
+          {
+            "id": "start",
+            "inert": false,
+            "opacity": "1",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+          },
+          {
+            "id": "curiosity",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+          },
+          {
+            "id": "creation",
+            "inert": true,
+            "opacity": "0",
+            "loaded": false
+          },
+          {
+            "id": "ascent",
+            "inert": true,
+            "opacity": "0",
+            "loaded": false
+          },
+          {
+            "id": "momentum",
+            "inert": true,
+            "opacity": "0",
+            "loaded": false
+          },
+          {
+            "id": "conversation",
+            "inert": true,
+            "opacity": "0",
+            "loaded": false
+          }
+        ]
+      },
+      "steps": [
+        {
+          "inspected": "ascent",
+          "hash": "#ascent",
+          "live": true,
+          "current": "#ascent",
+          "scroll": 2912,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": true,
+              "opacity": "0",
+              "loaded": false
+            }
+          ]
+        },
+        {
+          "inspected": "conversation",
+          "hash": "#conversation",
+          "live": true,
+          "current": "#conversation",
+          "scroll": 4853,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-1664.tsn4OXEm.webp"
+            }
+          ]
+        },
+        {
+          "inspected": "curiosity",
+          "hash": "#curiosity",
+          "live": true,
+          "current": "#curiosity",
+          "scroll": 971,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-1664.tsn4OXEm.webp"
+            }
+          ]
+        },
+        {
+          "inspected": "start",
+          "hash": "#start",
+          "live": true,
+          "current": "#start",
+          "scroll": 0,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-1664.tsn4OXEm.webp"
+            }
+          ]
+        }
+      ],
+      "keyboard": {
+        "hash": "#conversation",
+        "live": true,
+        "current": "#conversation",
+        "scroll": 4853,
+        "overflow": false,
+        "images": [
+          {
+            "id": "start",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+          },
+          {
+            "id": "curiosity",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+          },
+          {
+            "id": "creation",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+          },
+          {
+            "id": "ascent",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+          },
+          {
+            "id": "momentum",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+          },
+          {
+            "id": "conversation",
+            "inert": false,
+            "opacity": "1",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-1664.tsn4OXEm.webp"
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "test": "navigation",
+      "width": 1366,
+      "before": {
+        "hash": "",
+        "live": true,
+        "current": "#start",
+        "scroll": 0,
+        "overflow": false,
+        "images": [
+          {
+            "id": "start",
+            "inert": false,
+            "opacity": "1",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-2752.CydBDtf7.webp"
+          },
+          {
+            "id": "curiosity",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-2752.6LUEJBEx.webp"
+          },
+          {
+            "id": "creation",
+            "inert": true,
+            "opacity": "0",
+            "loaded": false
+          },
+          {
+            "id": "ascent",
+            "inert": true,
+            "opacity": "0",
+            "loaded": false
+          },
+          {
+            "id": "momentum",
+            "inert": true,
+            "opacity": "0",
+            "loaded": false
+          },
+          {
+            "id": "conversation",
+            "inert": true,
+            "opacity": "0",
+            "loaded": false
+          }
+        ]
+      },
+      "steps": [
+        {
+          "inspected": "ascent",
+          "hash": "#ascent",
+          "live": true,
+          "current": "#ascent",
+          "scroll": 2650,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-2752.CydBDtf7.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-2752.6LUEJBEx.webp"
+            },
+            {
+              "id": "creation",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-2752.CwdkArR5.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-2752.Bo9Bmg1a.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-2752.CkXFJnLo.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": true,
+              "opacity": "0",
+              "loaded": false
+            }
+          ]
+        },
+        {
+          "inspected": "conversation",
+          "hash": "#conversation",
+          "live": true,
+          "current": "#conversation",
+          "scroll": 4416,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-2752.CydBDtf7.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-2752.6LUEJBEx.webp"
+            },
+            {
+              "id": "creation",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-2752.CwdkArR5.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-2752.Bo9Bmg1a.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-2752.CkXFJnLo.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-2752.BfFgw1QI.webp"
+            }
+          ]
+        },
+        {
+          "inspected": "curiosity",
+          "hash": "#curiosity",
+          "live": true,
+          "current": "#curiosity",
+          "scroll": 883,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-2752.CydBDtf7.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-2752.6LUEJBEx.webp"
+            },
+            {
+              "id": "creation",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-2752.CwdkArR5.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-2752.Bo9Bmg1a.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-2752.CkXFJnLo.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-2752.BfFgw1QI.webp"
+            }
+          ]
+        },
+        {
+          "inspected": "start",
+          "hash": "#start",
+          "live": true,
+          "current": "#start",
+          "scroll": 0,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-2752.CydBDtf7.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-2752.6LUEJBEx.webp"
+            },
+            {
+              "id": "creation",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-2752.CwdkArR5.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-2752.Bo9Bmg1a.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-2752.CkXFJnLo.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-2752.BfFgw1QI.webp"
+            }
+          ]
+        }
+      ],
+      "keyboard": {
+        "hash": "#conversation",
+        "live": true,
+        "current": "#conversation",
+        "scroll": 4416,
+        "overflow": false,
+        "images": [
+          {
+            "id": "start",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-2752.CydBDtf7.webp"
+          },
+          {
+            "id": "curiosity",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-2752.6LUEJBEx.webp"
+          },
+          {
+            "id": "creation",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-2752.CwdkArR5.webp"
+          },
+          {
+            "id": "ascent",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-2752.Bo9Bmg1a.webp"
+          },
+          {
+            "id": "momentum",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-2752.CkXFJnLo.webp"
+          },
+          {
+            "id": "conversation",
+            "inert": false,
+            "opacity": "1",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-2752.BfFgw1QI.webp"
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "test": "direct-hash",
+      "id": "curiosity",
+      "state": {
+        "hash": "#curiosity",
+        "live": true,
+        "current": "#curiosity",
+        "scroll": 971,
+        "overflow": false,
+        "images": [
+          {
+            "id": "start",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+          },
+          {
+            "id": "curiosity",
+            "inert": false,
+            "opacity": "1",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+          },
+          {
+            "id": "creation",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+          },
+          {
+            "id": "ascent",
+            "inert": true,
+            "opacity": "0",
+            "loaded": false
+          },
+          {
+            "id": "momentum",
+            "inert": true,
+            "opacity": "0",
+            "loaded": false
+          },
+          {
+            "id": "conversation",
+            "inert": true,
+            "opacity": "0",
+            "loaded": false
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "test": "direct-hash",
+      "id": "creation",
+      "state": {
+        "hash": "#creation",
+        "live": true,
+        "current": "#creation",
+        "scroll": 1941,
+        "overflow": false,
+        "images": [
+          {
+            "id": "start",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+          },
+          {
+            "id": "curiosity",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+          },
+          {
+            "id": "creation",
+            "inert": false,
+            "opacity": "1",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+          },
+          {
+            "id": "ascent",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+          },
+          {
+            "id": "momentum",
+            "inert": true,
+            "opacity": "0",
+            "loaded": false
+          },
+          {
+            "id": "conversation",
+            "inert": true,
+            "opacity": "0",
+            "loaded": false
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "test": "direct-hash",
+      "id": "ascent",
+      "state": {
+        "hash": "#ascent",
+        "live": true,
+        "current": "#ascent",
+        "scroll": 2912,
+        "overflow": false,
+        "images": [
+          {
+            "id": "start",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+          },
+          {
+            "id": "curiosity",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+          },
+          {
+            "id": "creation",
+            "inert": true,
+            "opacity": "0",
+            "loaded": false
+          },
+          {
+            "id": "ascent",
+            "inert": false,
+            "opacity": "1",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+          },
+          {
+            "id": "momentum",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+          },
+          {
+            "id": "conversation",
+            "inert": true,
+            "opacity": "0",
+            "loaded": false
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "test": "direct-hash",
+      "id": "momentum",
+      "state": {
+        "hash": "#momentum",
+        "live": true,
+        "current": "#momentum",
+        "scroll": 3882,
+        "overflow": false,
+        "images": [
+          {
+            "id": "start",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+          },
+          {
+            "id": "curiosity",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+          },
+          {
+            "id": "creation",
+            "inert": true,
+            "opacity": "0",
+            "loaded": false
+          },
+          {
+            "id": "ascent",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+          },
+          {
+            "id": "momentum",
+            "inert": false,
+            "opacity": "1",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+          },
+          {
+            "id": "conversation",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-1664.tsn4OXEm.webp"
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "test": "direct-hash",
+      "id": "conversation",
+      "state": {
+        "hash": "#conversation",
+        "live": true,
+        "current": "#conversation",
+        "scroll": 4853,
+        "overflow": false,
+        "images": [
+          {
+            "id": "start",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+          },
+          {
+            "id": "curiosity",
+            "inert": true,
+            "opacity": "0",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+          },
+          {
+            "id": "creation",
+            "inert": true,
+            "opacity": "0",
+            "loaded": false
+          },
+          {
+            "id": "ascent",
+            "inert": true,
+            "opacity": "0",
+            "loaded": false
+          },
+          {
+            "id": "momentum",
+            "inert": true,
+            "opacity": "0",
+            "loaded": false
+          },
+          {
+            "id": "conversation",
+            "inert": false,
+            "opacity": "1",
+            "loaded": true,
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-1664.tsn4OXEm.webp"
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "test": "reduced",
+      "steps": [
+        {
+          "inspected": "start",
+          "hash": "#ascent",
+          "live": false,
+          "current": "#start",
+          "scroll": 0,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": false
+            }
+          ]
+        },
+        {
+          "inspected": "curiosity",
+          "hash": "#ascent",
+          "live": false,
+          "current": "#start",
+          "scroll": 894,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": false
+            }
+          ]
+        },
+        {
+          "inspected": "creation",
+          "hash": "#ascent",
+          "live": false,
+          "current": "#start",
+          "scroll": 1740,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": false
+            }
+          ]
+        },
+        {
+          "inspected": "ascent",
+          "hash": "#ascent",
+          "live": false,
+          "current": "#start",
+          "scroll": 2633,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": false
+            }
+          ]
+        },
+        {
+          "inspected": "momentum",
+          "hash": "#ascent",
+          "live": false,
+          "current": "#start",
+          "scroll": 3504,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-1664.tsn4OXEm.webp"
+            }
+          ]
+        },
+        {
+          "inspected": "conversation",
+          "hash": "#ascent",
+          "live": false,
+          "current": "#start",
+          "scroll": 4374,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-1664.tsn4OXEm.webp"
+            }
+          ]
+        },
+        {
+          "hash": "#ascent",
+          "live": true,
+          "current": "#ascent",
+          "scroll": 2912,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": true,
+              "opacity": "0",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-1664.tsn4OXEm.webp"
+            }
+          ]
+        },
+        {
+          "hash": "#ascent",
+          "live": false,
+          "current": "#start",
+          "scroll": 0,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-1664.tsn4OXEm.webp"
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "test": "no-js",
+      "steps": [
+        {
+          "inspected": "start",
+          "hash": "#ascent",
+          "live": false,
+          "current": "#start",
+          "scroll": 0,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-1664.tsn4OXEm.webp"
+            }
+          ]
+        },
+        {
+          "inspected": "curiosity",
+          "hash": "#ascent",
+          "live": false,
+          "current": "#start",
+          "scroll": 894,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-1664.tsn4OXEm.webp"
+            }
+          ]
+        },
+        {
+          "inspected": "creation",
+          "hash": "#ascent",
+          "live": false,
+          "current": "#start",
+          "scroll": 1740,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-1664.tsn4OXEm.webp"
+            }
+          ]
+        },
+        {
+          "inspected": "ascent",
+          "hash": "#ascent",
+          "live": false,
+          "current": "#start",
+          "scroll": 2633,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-1664.tsn4OXEm.webp"
+            }
+          ]
+        },
+        {
+          "inspected": "momentum",
+          "hash": "#ascent",
+          "live": false,
+          "current": "#start",
+          "scroll": 3504,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-1664.tsn4OXEm.webp"
+            }
+          ]
+        },
+        {
+          "inspected": "conversation",
+          "hash": "#ascent",
+          "live": false,
+          "current": "#start",
+          "scroll": 4374,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-1664.tsn4OXEm.webp"
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "test": "short-window",
+      "steps": [
+        {
+          "inspected": "start",
+          "hash": "#ascent",
+          "live": false,
+          "current": "#start",
+          "scroll": 0,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": false
+            }
+          ]
+        },
+        {
+          "inspected": "curiosity",
+          "hash": "#ascent",
+          "live": false,
+          "current": "#start",
+          "scroll": 760,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": false
+            }
+          ]
+        },
+        {
+          "inspected": "creation",
+          "hash": "#ascent",
+          "live": false,
+          "current": "#start",
+          "scroll": 1520,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": false
+            }
+          ]
+        },
+        {
+          "inspected": "ascent",
+          "hash": "#ascent",
+          "live": false,
+          "current": "#start",
+          "scroll": 2280,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": false
+            }
+          ]
+        },
+        {
+          "inspected": "momentum",
+          "hash": "#ascent",
+          "live": false,
+          "current": "#start",
+          "scroll": 3040,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": false
+            }
+          ]
+        },
+        {
+          "inspected": "conversation",
+          "hash": "#ascent",
+          "live": false,
+          "current": "#start",
+          "scroll": 3800,
+          "overflow": false,
+          "images": [
+            {
+              "id": "start",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+            },
+            {
+              "id": "curiosity",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+            },
+            {
+              "id": "creation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+            },
+            {
+              "id": "ascent",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+            },
+            {
+              "id": "momentum",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+            },
+            {
+              "id": "conversation",
+              "inert": false,
+              "opacity": "1",
+              "loaded": true,
+              "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-1664.tsn4OXEm.webp"
+            }
+          ]
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,1291 @@
+{
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/158.0.8127.88",
+    "revision": "@0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "jsVersion": "15.8.62.31"
+  },
+  "phase": "before",
+  "url": "http://localhost:4323/",
+  "results": [
+    {
+      "width": 390,
+      "height": 844,
+      "dsf": 1,
+      "requests": [
+        {
+          "url": "http://localhost:4323/_astro/eg-logo.Cg4eueYp.svg",
+          "priority": "Medium",
+          "time": 101141.394932
+        },
+        {
+          "url": "http://localhost:4323/_astro/skolkovo.DOvHyew_.webp",
+          "priority": "Medium",
+          "time": 101141.395072
+        },
+        {
+          "url": "http://localhost:4323/_astro/rosseti.DcyxXGze.webp",
+          "priority": "Medium",
+          "time": 101141.395139
+        },
+        {
+          "url": "http://localhost:4323/_astro/tetra-trans.CQj1540K.webp",
+          "priority": "Medium",
+          "time": 101141.395225
+        },
+        {
+          "url": "http://localhost:4323/_astro/skolkovo-school.BKa4N0sj.webp",
+          "priority": "Medium",
+          "time": 101141.395267
+        },
+        {
+          "url": "http://localhost:4323/_astro/start.CTQgYp_w.webp",
+          "priority": "High",
+          "time": 101141.395305
+        },
+        {
+          "url": "http://localhost:4323/_astro/curiosity.BQPutM2G.webp",
+          "priority": "Low",
+          "time": 101141.395402
+        },
+        {
+          "url": "http://localhost:4323/_astro/creation.a0tuZyAb.webp",
+          "priority": "Low",
+          "time": 101141.395519
+        },
+        {
+          "url": "http://localhost:4323/_astro/ascent.Dbx4RM-B.webp",
+          "priority": "Low",
+          "time": 101141.395579
+        },
+        {
+          "url": "http://localhost:4323/_astro/momentum.CRJcpdWg.webp",
+          "priority": "Low",
+          "time": 101141.395645
+        },
+        {
+          "url": "http://localhost:4323/_astro/conversation.C5MTES1C.webp",
+          "priority": "Low",
+          "time": 101141.395712
+        }
+      ],
+      "state": {
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 1,
+        "images": [
+          {
+            "src": "http://localhost:4323/_astro/start.CTQgYp_w.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/curiosity.BQPutM2G.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/creation.a0tuZyAb.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/ascent.Dbx4RM-B.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/momentum.CRJcpdWg.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/conversation.C5MTES1C.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 2752,
+            "loaded": true
+          }
+        ],
+        "resources": [
+          {
+            "name": "http://localhost:4323/_astro/eg-logo.DXp5lwoE.css",
+            "bytes": 15764,
+            "start": 22,
+            "end": 30.600000008940697
+          },
+          {
+            "name": "http://localhost:4323/_astro/eg-logo.Cg4eueYp.svg",
+            "bytes": 2471,
+            "start": 22.400000005960464,
+            "end": 33.30000001192093
+          },
+          {
+            "name": "http://localhost:4323/_astro/skolkovo.DOvHyew_.webp",
+            "bytes": 5662,
+            "start": 22.5,
+            "end": 39.20000000298023
+          },
+          {
+            "name": "http://localhost:4323/_astro/rosseti.DcyxXGze.webp",
+            "bytes": 6502,
+            "start": 22.600000008940697,
+            "end": 40.20000000298023
+          },
+          {
+            "name": "http://localhost:4323/_astro/tetra-trans.CQj1540K.webp",
+            "bytes": 6276,
+            "start": 22.600000008940697,
+            "end": 48
+          },
+          {
+            "name": "http://localhost:4323/_astro/skolkovo-school.BKa4N0sj.webp",
+            "bytes": 14976,
+            "start": 22.600000008940697,
+            "end": 50.20000000298023
+          },
+          {
+            "name": "http://localhost:4323/_astro/start.CTQgYp_w.webp",
+            "bytes": 2881894,
+            "start": 22.700000002980232,
+            "end": 111.1000000089407
+          },
+          {
+            "name": "http://localhost:4323/_astro/curiosity.BQPutM2G.webp",
+            "bytes": 3259984,
+            "start": 22.80000001192093,
+            "end": 132.5
+          },
+          {
+            "name": "http://localhost:4323/_astro/creation.a0tuZyAb.webp",
+            "bytes": 3125960,
+            "start": 22.900000005960464,
+            "end": 126.20000000298023
+          },
+          {
+            "name": "http://localhost:4323/_astro/ascent.Dbx4RM-B.webp",
+            "bytes": 2719746,
+            "start": 23,
+            "end": 127.30000001192093
+          },
+          {
+            "name": "http://localhost:4323/_astro/momentum.CRJcpdWg.webp",
+            "bytes": 2791882,
+            "start": 23.100000008940697,
+            "end": 128.80000001192093
+          },
+          {
+            "name": "http://localhost:4323/_astro/conversation.C5MTES1C.webp",
+            "bytes": 3627432,
+            "start": 23.100000008940697,
+            "end": 151.30000001192093
+          },
+          {
+            "name": "http://localhost:4323/_astro/index.astro_astro_type_script_index_0_lang.cIcLphb7.js",
+            "bytes": 117923,
+            "start": 23.200000002980232,
+            "end": 39.5
+          },
+          {
+            "name": "http://localhost:4323/_astro/manrope-latin-wght-normal.DHIcAJRg.woff2",
+            "bytes": 24836,
+            "start": 63.5,
+            "end": 113.20000000298023
+          },
+          {
+            "name": "http://localhost:4323/_astro/manrope-cyrillic-wght-normal.Dvxsihut.woff2",
+            "bytes": 14500,
+            "start": 82.6000000089407,
+            "end": 117.6000000089407
+          },
+          {
+            "name": "http://localhost:4323/_astro/manrope-latin-ext-wght-normal.Ch3YOpNY.woff2",
+            "bytes": 15120,
+            "start": 89,
+            "end": 120
+          }
+        ],
+        "overflow": false
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "dsf": 2,
+      "requests": [
+        {
+          "url": "http://localhost:4323/_astro/eg-logo.Cg4eueYp.svg",
+          "priority": "Medium",
+          "time": 101143.58711
+        },
+        {
+          "url": "http://localhost:4323/_astro/skolkovo.DOvHyew_.webp",
+          "priority": "Medium",
+          "time": 101143.587204
+        },
+        {
+          "url": "http://localhost:4323/_astro/rosseti.DcyxXGze.webp",
+          "priority": "Medium",
+          "time": 101143.587313
+        },
+        {
+          "url": "http://localhost:4323/_astro/tetra-trans.CQj1540K.webp",
+          "priority": "Medium",
+          "time": 101143.587369
+        },
+        {
+          "url": "http://localhost:4323/_astro/skolkovo-school.BKa4N0sj.webp",
+          "priority": "Medium",
+          "time": 101143.587414
+        },
+        {
+          "url": "http://localhost:4323/_astro/start.CTQgYp_w.webp",
+          "priority": "High",
+          "time": 101143.587446
+        },
+        {
+          "url": "http://localhost:4323/_astro/curiosity.BQPutM2G.webp",
+          "priority": "Low",
+          "time": 101143.587546
+        },
+        {
+          "url": "http://localhost:4323/_astro/creation.a0tuZyAb.webp",
+          "priority": "Low",
+          "time": 101143.587635
+        },
+        {
+          "url": "http://localhost:4323/_astro/ascent.Dbx4RM-B.webp",
+          "priority": "Low",
+          "time": 101143.58774
+        },
+        {
+          "url": "http://localhost:4323/_astro/momentum.CRJcpdWg.webp",
+          "priority": "Low",
+          "time": 101143.587803
+        },
+        {
+          "url": "http://localhost:4323/_astro/conversation.C5MTES1C.webp",
+          "priority": "Low",
+          "time": 101143.587855
+        }
+      ],
+      "state": {
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 2,
+        "images": [
+          {
+            "src": "http://localhost:4323/_astro/start.CTQgYp_w.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/curiosity.BQPutM2G.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/creation.a0tuZyAb.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/ascent.Dbx4RM-B.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/momentum.CRJcpdWg.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/conversation.C5MTES1C.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 2752,
+            "loaded": true
+          }
+        ],
+        "resources": [
+          {
+            "name": "http://localhost:4323/_astro/eg-logo.DXp5lwoE.css",
+            "bytes": 15764,
+            "start": 16,
+            "end": 19.299999997019768
+          },
+          {
+            "name": "http://localhost:4323/_astro/eg-logo.Cg4eueYp.svg",
+            "bytes": 2471,
+            "start": 16.299999997019768,
+            "end": 21.799999997019768
+          },
+          {
+            "name": "http://localhost:4323/_astro/skolkovo.DOvHyew_.webp",
+            "bytes": 5662,
+            "start": 16.400000005960464,
+            "end": 24.700000002980232
+          },
+          {
+            "name": "http://localhost:4323/_astro/rosseti.DcyxXGze.webp",
+            "bytes": 6502,
+            "start": 16.5,
+            "end": 37
+          },
+          {
+            "name": "http://localhost:4323/_astro/tetra-trans.CQj1540K.webp",
+            "bytes": 6276,
+            "start": 16.600000008940697,
+            "end": 33.6000000089407
+          },
+          {
+            "name": "http://localhost:4323/_astro/skolkovo-school.BKa4N0sj.webp",
+            "bytes": 14976,
+            "start": 16.700000002980232,
+            "end": 35.20000000298023
+          },
+          {
+            "name": "http://localhost:4323/_astro/start.CTQgYp_w.webp",
+            "bytes": 2881894,
+            "start": 16.700000002980232,
+            "end": 82.5
+          },
+          {
+            "name": "http://localhost:4323/_astro/curiosity.BQPutM2G.webp",
+            "bytes": 3259984,
+            "start": 16.700000002980232,
+            "end": 108.70000000298023
+          },
+          {
+            "name": "http://localhost:4323/_astro/creation.a0tuZyAb.webp",
+            "bytes": 3125960,
+            "start": 16.900000005960464,
+            "end": 99.1000000089407
+          },
+          {
+            "name": "http://localhost:4323/_astro/ascent.Dbx4RM-B.webp",
+            "bytes": 2719746,
+            "start": 16.900000005960464,
+            "end": 94.1000000089407
+          },
+          {
+            "name": "http://localhost:4323/_astro/momentum.CRJcpdWg.webp",
+            "bytes": 2791882,
+            "start": 17,
+            "end": 101.6000000089407
+          },
+          {
+            "name": "http://localhost:4323/_astro/conversation.C5MTES1C.webp",
+            "bytes": 3627432,
+            "start": 17.100000008940697,
+            "end": 140.1000000089407
+          },
+          {
+            "name": "http://localhost:4323/_astro/index.astro_astro_type_script_index_0_lang.cIcLphb7.js",
+            "bytes": 117923,
+            "start": 17.100000008940697,
+            "end": 30.400000005960464
+          },
+          {
+            "name": "http://localhost:4323/_astro/manrope-latin-wght-normal.DHIcAJRg.woff2",
+            "bytes": 24836,
+            "start": 31.5,
+            "end": 41.20000000298023
+          },
+          {
+            "name": "http://localhost:4323/_astro/manrope-cyrillic-wght-normal.Dvxsihut.woff2",
+            "bytes": 14500,
+            "start": 52.29999999701977,
+            "end": 56.400000005960464
+          },
+          {
+            "name": "http://localhost:4323/_astro/manrope-latin-ext-wght-normal.Ch3YOpNY.woff2",
+            "bytes": 15120,
+            "start": 60,
+            "end": 88.1000000089407
+          }
+        ],
+        "overflow": false
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "dsf": 3,
+      "requests": [
+        {
+          "url": "http://localhost:4323/_astro/eg-logo.Cg4eueYp.svg",
+          "priority": "Medium",
+          "time": 101145.739606
+        },
+        {
+          "url": "http://localhost:4323/_astro/skolkovo.DOvHyew_.webp",
+          "priority": "Medium",
+          "time": 101145.739694
+        },
+        {
+          "url": "http://localhost:4323/_astro/rosseti.DcyxXGze.webp",
+          "priority": "Medium",
+          "time": 101145.739742
+        },
+        {
+          "url": "http://localhost:4323/_astro/tetra-trans.CQj1540K.webp",
+          "priority": "Medium",
+          "time": 101145.739791
+        },
+        {
+          "url": "http://localhost:4323/_astro/skolkovo-school.BKa4N0sj.webp",
+          "priority": "Medium",
+          "time": 101145.739829
+        },
+        {
+          "url": "http://localhost:4323/_astro/start.CTQgYp_w.webp",
+          "priority": "High",
+          "time": 101145.739863
+        },
+        {
+          "url": "http://localhost:4323/_astro/curiosity.BQPutM2G.webp",
+          "priority": "Low",
+          "time": 101145.739979
+        },
+        {
+          "url": "http://localhost:4323/_astro/creation.a0tuZyAb.webp",
+          "priority": "Low",
+          "time": 101145.740256
+        },
+        {
+          "url": "http://localhost:4323/_astro/ascent.Dbx4RM-B.webp",
+          "priority": "Low",
+          "time": 101145.740343
+        },
+        {
+          "url": "http://localhost:4323/_astro/momentum.CRJcpdWg.webp",
+          "priority": "Low",
+          "time": 101145.74041
+        },
+        {
+          "url": "http://localhost:4323/_astro/conversation.C5MTES1C.webp",
+          "priority": "Low",
+          "time": 101145.740468
+        }
+      ],
+      "state": {
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 3,
+        "images": [
+          {
+            "src": "http://localhost:4323/_astro/start.CTQgYp_w.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/curiosity.BQPutM2G.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/creation.a0tuZyAb.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/ascent.Dbx4RM-B.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/momentum.CRJcpdWg.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/conversation.C5MTES1C.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 2752,
+            "loaded": true
+          }
+        ],
+        "resources": [
+          {
+            "name": "http://localhost:4323/_astro/eg-logo.DXp5lwoE.css",
+            "bytes": 15764,
+            "start": 16.799999997019768,
+            "end": 25.799999997019768
+          },
+          {
+            "name": "http://localhost:4323/_astro/eg-logo.Cg4eueYp.svg",
+            "bytes": 2471,
+            "start": 17.299999997019768,
+            "end": 24.899999991059303
+          },
+          {
+            "name": "http://localhost:4323/_astro/skolkovo.DOvHyew_.webp",
+            "bytes": 5662,
+            "start": 17.299999997019768,
+            "end": 29.599999994039536
+          },
+          {
+            "name": "http://localhost:4323/_astro/rosseti.DcyxXGze.webp",
+            "bytes": 6502,
+            "start": 17.399999991059303,
+            "end": 31.799999997019768
+          },
+          {
+            "name": "http://localhost:4323/_astro/tetra-trans.CQj1540K.webp",
+            "bytes": 6276,
+            "start": 17.399999991059303,
+            "end": 38.29999999701977
+          },
+          {
+            "name": "http://localhost:4323/_astro/skolkovo-school.BKa4N0sj.webp",
+            "bytes": 14976,
+            "start": 17.5,
+            "end": 36.099999994039536
+          },
+          {
+            "name": "http://localhost:4323/_astro/start.CTQgYp_w.webp",
+            "bytes": 2881894,
+            "start": 17.5,
+            "end": 90.19999998807907
+          },
+          {
+            "name": "http://localhost:4323/_astro/curiosity.BQPutM2G.webp",
+            "bytes": 3259984,
+            "start": 17.599999994039536,
+            "end": 110.5
+          },
+          {
+            "name": "http://localhost:4323/_astro/creation.a0tuZyAb.webp",
+            "bytes": 3125960,
+            "start": 17.799999997019768,
+            "end": 107.79999999701977
+          },
+          {
+            "name": "http://localhost:4323/_astro/ascent.Dbx4RM-B.webp",
+            "bytes": 2719746,
+            "start": 18,
+            "end": 101.69999998807907
+          },
+          {
+            "name": "http://localhost:4323/_astro/momentum.CRJcpdWg.webp",
+            "bytes": 2791882,
+            "start": 18,
+            "end": 109.8999999910593
+          },
+          {
+            "name": "http://localhost:4323/_astro/conversation.C5MTES1C.webp",
+            "bytes": 3627432,
+            "start": 18,
+            "end": 123.09999999403954
+          },
+          {
+            "name": "http://localhost:4323/_astro/index.astro_astro_type_script_index_0_lang.cIcLphb7.js",
+            "bytes": 117923,
+            "start": 18.19999998807907,
+            "end": 32.599999994039536
+          },
+          {
+            "name": "http://localhost:4323/_astro/manrope-latin-wght-normal.DHIcAJRg.woff2",
+            "bytes": 24836,
+            "start": 34.69999998807907,
+            "end": 41.8999999910593
+          },
+          {
+            "name": "http://localhost:4323/_astro/manrope-cyrillic-wght-normal.Dvxsihut.woff2",
+            "bytes": 14500,
+            "start": 56.099999994039536,
+            "end": 93.5
+          },
+          {
+            "name": "http://localhost:4323/_astro/manrope-latin-ext-wght-normal.Ch3YOpNY.woff2",
+            "bytes": 15120,
+            "start": 65.8999999910593,
+            "end": 96.69999998807907
+          }
+        ],
+        "overflow": false
+      },
+      "errors": []
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "dsf": 1,
+      "requests": [
+        {
+          "url": "http://localhost:4323/_astro/eg-logo.Cg4eueYp.svg",
+          "priority": "Medium",
+          "time": 101147.848901
+        },
+        {
+          "url": "http://localhost:4323/_astro/skolkovo.DOvHyew_.webp",
+          "priority": "Medium",
+          "time": 101147.849886
+        },
+        {
+          "url": "http://localhost:4323/_astro/rosseti.DcyxXGze.webp",
+          "priority": "Medium",
+          "time": 101147.850057
+        },
+        {
+          "url": "http://localhost:4323/_astro/tetra-trans.CQj1540K.webp",
+          "priority": "Medium",
+          "time": 101147.850122
+        },
+        {
+          "url": "http://localhost:4323/_astro/skolkovo-school.BKa4N0sj.webp",
+          "priority": "Medium",
+          "time": 101147.85017
+        },
+        {
+          "url": "http://localhost:4323/_astro/start.CTQgYp_w.webp",
+          "priority": "High",
+          "time": 101147.850214
+        },
+        {
+          "url": "http://localhost:4323/_astro/curiosity.BQPutM2G.webp",
+          "priority": "Low",
+          "time": 101147.850349
+        },
+        {
+          "url": "http://localhost:4323/_astro/creation.a0tuZyAb.webp",
+          "priority": "Low",
+          "time": 101147.850436
+        },
+        {
+          "url": "http://localhost:4323/_astro/ascent.Dbx4RM-B.webp",
+          "priority": "Low",
+          "time": 101147.850513
+        },
+        {
+          "url": "http://localhost:4323/_astro/momentum.CRJcpdWg.webp",
+          "priority": "Low",
+          "time": 101147.850618
+        },
+        {
+          "url": "http://localhost:4323/_astro/conversation.C5MTES1C.webp",
+          "priority": "Low",
+          "time": 101147.850709
+        }
+      ],
+      "state": {
+        "viewport": [
+          1366,
+          768
+        ],
+        "dpr": 1,
+        "images": [
+          {
+            "src": "http://localhost:4323/_astro/start.CTQgYp_w.webp",
+            "width": 1188.40625,
+            "layoutWidth": 1188,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/curiosity.BQPutM2G.webp",
+            "width": 1188.40625,
+            "layoutWidth": 1188,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/creation.a0tuZyAb.webp",
+            "width": 1188.40625,
+            "layoutWidth": 1188,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/ascent.Dbx4RM-B.webp",
+            "width": 1188.40625,
+            "layoutWidth": 1188,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/momentum.CRJcpdWg.webp",
+            "width": 1188.40625,
+            "layoutWidth": 1188,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/conversation.C5MTES1C.webp",
+            "width": 1188.40625,
+            "layoutWidth": 1188,
+            "naturalWidth": 2752,
+            "loaded": true
+          }
+        ],
+        "resources": [
+          {
+            "name": "http://localhost:4323/_astro/eg-logo.DXp5lwoE.css",
+            "bytes": 15764,
+            "start": 10.700000002980232,
+            "end": 16.200000002980232
+          },
+          {
+            "name": "http://localhost:4323/_astro/eg-logo.Cg4eueYp.svg",
+            "bytes": 2471,
+            "start": 11.299999997019768,
+            "end": 14.399999991059303
+          },
+          {
+            "name": "http://localhost:4323/_astro/skolkovo.DOvHyew_.webp",
+            "bytes": 5662,
+            "start": 12.200000002980232,
+            "end": 25.599999994039536
+          },
+          {
+            "name": "http://localhost:4323/_astro/rosseti.DcyxXGze.webp",
+            "bytes": 6502,
+            "start": 12.399999991059303,
+            "end": 26.200000002980232
+          },
+          {
+            "name": "http://localhost:4323/_astro/tetra-trans.CQj1540K.webp",
+            "bytes": 6276,
+            "start": 12.399999991059303,
+            "end": 34.29999999701977
+          },
+          {
+            "name": "http://localhost:4323/_astro/skolkovo-school.BKa4N0sj.webp",
+            "bytes": 14976,
+            "start": 12.399999991059303,
+            "end": 46.79999999701977
+          },
+          {
+            "name": "http://localhost:4323/_astro/start.CTQgYp_w.webp",
+            "bytes": 2881894,
+            "start": 12.599999994039536,
+            "end": 125.79999999701977
+          },
+          {
+            "name": "http://localhost:4323/_astro/curiosity.BQPutM2G.webp",
+            "bytes": 3259984,
+            "start": 12.700000002980232,
+            "end": 153.09999999403954
+          },
+          {
+            "name": "http://localhost:4323/_astro/ascent.Dbx4RM-B.webp",
+            "bytes": 2719746,
+            "start": 12.799999997019768,
+            "end": 138.79999999701977
+          },
+          {
+            "name": "http://localhost:4323/_astro/creation.a0tuZyAb.webp",
+            "bytes": 3125960,
+            "start": 12.799999997019768,
+            "end": 143.09999999403954
+          },
+          {
+            "name": "http://localhost:4323/_astro/momentum.CRJcpdWg.webp",
+            "bytes": 2791882,
+            "start": 13,
+            "end": 147.70000000298023
+          },
+          {
+            "name": "http://localhost:4323/_astro/conversation.C5MTES1C.webp",
+            "bytes": 3627432,
+            "start": 13,
+            "end": 195.20000000298023
+          },
+          {
+            "name": "http://localhost:4323/_astro/index.astro_astro_type_script_index_0_lang.cIcLphb7.js",
+            "bytes": 117923,
+            "start": 13.200000002980232,
+            "end": 22.399999991059303
+          },
+          {
+            "name": "http://localhost:4323/_astro/manrope-latin-wght-normal.DHIcAJRg.woff2",
+            "bytes": 24836,
+            "start": 49.70000000298023,
+            "end": 65.29999999701977
+          },
+          {
+            "name": "http://localhost:4323/_astro/manrope-cyrillic-wght-normal.Dvxsihut.woff2",
+            "bytes": 14500,
+            "start": 75.5,
+            "end": 134.20000000298023
+          },
+          {
+            "name": "http://localhost:4323/_astro/manrope-latin-ext-wght-normal.Ch3YOpNY.woff2",
+            "bytes": 15120,
+            "start": 86.79999999701977,
+            "end": 137.70000000298023
+          }
+        ],
+        "overflow": false
+      },
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "dsf": 1,
+      "requests": [
+        {
+          "url": "http://localhost:4323/_astro/eg-logo.Cg4eueYp.svg",
+          "priority": "Medium",
+          "time": 101150.047843
+        },
+        {
+          "url": "http://localhost:4323/_astro/skolkovo.DOvHyew_.webp",
+          "priority": "Medium",
+          "time": 101150.047993
+        },
+        {
+          "url": "http://localhost:4323/_astro/rosseti.DcyxXGze.webp",
+          "priority": "Medium",
+          "time": 101150.048256
+        },
+        {
+          "url": "http://localhost:4323/_astro/tetra-trans.CQj1540K.webp",
+          "priority": "Medium",
+          "time": 101150.048326
+        },
+        {
+          "url": "http://localhost:4323/_astro/skolkovo-school.BKa4N0sj.webp",
+          "priority": "Medium",
+          "time": 101150.048368
+        },
+        {
+          "url": "http://localhost:4323/_astro/start.CTQgYp_w.webp",
+          "priority": "High",
+          "time": 101150.048401
+        },
+        {
+          "url": "http://localhost:4323/_astro/curiosity.BQPutM2G.webp",
+          "priority": "Low",
+          "time": 101150.04849
+        },
+        {
+          "url": "http://localhost:4323/_astro/creation.a0tuZyAb.webp",
+          "priority": "Low",
+          "time": 101150.048567
+        },
+        {
+          "url": "http://localhost:4323/_astro/ascent.Dbx4RM-B.webp",
+          "priority": "Low",
+          "time": 101150.048625
+        },
+        {
+          "url": "http://localhost:4323/_astro/momentum.CRJcpdWg.webp",
+          "priority": "Low",
+          "time": 101150.048692
+        },
+        {
+          "url": "http://localhost:4323/_astro/conversation.C5MTES1C.webp",
+          "priority": "Low",
+          "time": 101150.048761
+        }
+      ],
+      "state": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "dpr": 1,
+        "images": [
+          {
+            "src": "http://localhost:4323/_astro/start.CTQgYp_w.webp",
+            "width": 1536,
+            "layoutWidth": 1536,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/curiosity.BQPutM2G.webp",
+            "width": 1536,
+            "layoutWidth": 1536,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/creation.a0tuZyAb.webp",
+            "width": 1536,
+            "layoutWidth": 1536,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/ascent.Dbx4RM-B.webp",
+            "width": 1536,
+            "layoutWidth": 1536,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/momentum.CRJcpdWg.webp",
+            "width": 1536,
+            "layoutWidth": 1536,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/conversation.C5MTES1C.webp",
+            "width": 1536,
+            "layoutWidth": 1536,
+            "naturalWidth": 2752,
+            "loaded": true
+          }
+        ],
+        "resources": [
+          {
+            "name": "http://localhost:4323/_astro/eg-logo.DXp5lwoE.css",
+            "bytes": 15764,
+            "start": 11,
+            "end": 14.5
+          },
+          {
+            "name": "http://localhost:4323/_astro/eg-logo.Cg4eueYp.svg",
+            "bytes": 2471,
+            "start": 11.600000008940697,
+            "end": 21.100000008940697
+          },
+          {
+            "name": "http://localhost:4323/_astro/skolkovo.DOvHyew_.webp",
+            "bytes": 5662,
+            "start": 11.900000005960464,
+            "end": 22.900000005960464
+          },
+          {
+            "name": "http://localhost:4323/_astro/rosseti.DcyxXGze.webp",
+            "bytes": 6502,
+            "start": 12,
+            "end": 29.200000002980232
+          },
+          {
+            "name": "http://localhost:4323/_astro/tetra-trans.CQj1540K.webp",
+            "bytes": 6276,
+            "start": 12,
+            "end": 33
+          },
+          {
+            "name": "http://localhost:4323/_astro/skolkovo-school.BKa4N0sj.webp",
+            "bytes": 14976,
+            "start": 12.100000008940697,
+            "end": 34.20000000298023
+          },
+          {
+            "name": "http://localhost:4323/_astro/start.CTQgYp_w.webp",
+            "bytes": 2881894,
+            "start": 12.100000008940697,
+            "end": 70.6000000089407
+          },
+          {
+            "name": "http://localhost:4323/_astro/curiosity.BQPutM2G.webp",
+            "bytes": 3259984,
+            "start": 12.200000002980232,
+            "end": 93.90000000596046
+          },
+          {
+            "name": "http://localhost:4323/_astro/creation.a0tuZyAb.webp",
+            "bytes": 3125960,
+            "start": 12.299999997019768,
+            "end": 87.90000000596046
+          },
+          {
+            "name": "http://localhost:4323/_astro/ascent.Dbx4RM-B.webp",
+            "bytes": 2719746,
+            "start": 12.299999997019768,
+            "end": 89.40000000596046
+          },
+          {
+            "name": "http://localhost:4323/_astro/momentum.CRJcpdWg.webp",
+            "bytes": 2791882,
+            "start": 12.400000005960464,
+            "end": 91.79999999701977
+          },
+          {
+            "name": "http://localhost:4323/_astro/conversation.C5MTES1C.webp",
+            "bytes": 3627432,
+            "start": 12.5,
+            "end": 113.90000000596046
+          },
+          {
+            "name": "http://localhost:4323/_astro/index.astro_astro_type_script_index_0_lang.cIcLphb7.js",
+            "bytes": 117923,
+            "start": 12.5,
+            "end": 23.400000005960464
+          },
+          {
+            "name": "http://localhost:4323/_astro/manrope-latin-wght-normal.DHIcAJRg.woff2",
+            "bytes": 24836,
+            "start": 36.400000005960464,
+            "end": 43
+          },
+          {
+            "name": "http://localhost:4323/_astro/manrope-cyrillic-wght-normal.Dvxsihut.woff2",
+            "bytes": 14500,
+            "start": 49.400000005960464,
+            "end": 74.90000000596046
+          },
+          {
+            "name": "http://localhost:4323/_astro/manrope-latin-ext-wght-normal.Ch3YOpNY.woff2",
+            "bytes": 15120,
+            "start": 53,
+            "end": 78
+          }
+        ],
+        "overflow": false
+      },
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "dsf": 2,
+      "requests": [
+        {
+          "url": "http://localhost:4323/_astro/eg-logo.Cg4eueYp.svg",
+          "priority": "Medium",
+          "time": 101152.147257
+        },
+        {
+          "url": "http://localhost:4323/_astro/skolkovo.DOvHyew_.webp",
+          "priority": "Medium",
+          "time": 101152.147348
+        },
+        {
+          "url": "http://localhost:4323/_astro/rosseti.DcyxXGze.webp",
+          "priority": "Medium",
+          "time": 101152.14739
+        },
+        {
+          "url": "http://localhost:4323/_astro/tetra-trans.CQj1540K.webp",
+          "priority": "Medium",
+          "time": 101152.147425
+        },
+        {
+          "url": "http://localhost:4323/_astro/skolkovo-school.BKa4N0sj.webp",
+          "priority": "Medium",
+          "time": 101152.147486
+        },
+        {
+          "url": "http://localhost:4323/_astro/start.CTQgYp_w.webp",
+          "priority": "High",
+          "time": 101152.147668
+        },
+        {
+          "url": "http://localhost:4323/_astro/curiosity.BQPutM2G.webp",
+          "priority": "Low",
+          "time": 101152.147821
+        },
+        {
+          "url": "http://localhost:4323/_astro/creation.a0tuZyAb.webp",
+          "priority": "Low",
+          "time": 101152.147888
+        },
+        {
+          "url": "http://localhost:4323/_astro/ascent.Dbx4RM-B.webp",
+          "priority": "Low",
+          "time": 101152.147954
+        },
+        {
+          "url": "http://localhost:4323/_astro/momentum.CRJcpdWg.webp",
+          "priority": "Low",
+          "time": 101152.148025
+        },
+        {
+          "url": "http://localhost:4323/_astro/conversation.C5MTES1C.webp",
+          "priority": "Low",
+          "time": 101152.148092
+        }
+      ],
+      "state": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "dpr": 2,
+        "images": [
+          {
+            "src": "http://localhost:4323/_astro/start.CTQgYp_w.webp",
+            "width": 1536,
+            "layoutWidth": 1536,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/curiosity.BQPutM2G.webp",
+            "width": 1536,
+            "layoutWidth": 1536,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/creation.a0tuZyAb.webp",
+            "width": 1536,
+            "layoutWidth": 1536,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/ascent.Dbx4RM-B.webp",
+            "width": 1536,
+            "layoutWidth": 1536,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/momentum.CRJcpdWg.webp",
+            "width": 1536,
+            "layoutWidth": 1536,
+            "naturalWidth": 2752,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4323/_astro/conversation.C5MTES1C.webp",
+            "width": 1536,
+            "layoutWidth": 1536,
+            "naturalWidth": 2752,
+            "loaded": true
+          }
+        ],
+        "resources": [
+          {
+            "name": "http://localhost:4323/_astro/eg-logo.DXp5lwoE.css",
+            "bytes": 15764,
+            "start": 10.799999997019768,
+            "end": 13.599999994039536
+          },
+          {
+            "name": "http://localhost:4323/_astro/eg-logo.Cg4eueYp.svg",
+            "bytes": 2471,
+            "start": 11.099999994039536,
+            "end": 19.399999991059303
+          },
+          {
+            "name": "http://localhost:4323/_astro/skolkovo.DOvHyew_.webp",
+            "bytes": 5662,
+            "start": 11.200000002980232,
+            "end": 28.099999994039536
+          },
+          {
+            "name": "http://localhost:4323/_astro/rosseti.DcyxXGze.webp",
+            "bytes": 6502,
+            "start": 11.200000002980232,
+            "end": 37.599999994039536
+          },
+          {
+            "name": "http://localhost:4323/_astro/tetra-trans.CQj1540K.webp",
+            "bytes": 6276,
+            "start": 11.299999997019768,
+            "end": 35
+          },
+          {
+            "name": "http://localhost:4323/_astro/skolkovo-school.BKa4N0sj.webp",
+            "bytes": 14976,
+            "start": 11.299999997019768,
+            "end": 39.8999999910593
+          },
+          {
+            "name": "http://localhost:4323/_astro/start.CTQgYp_w.webp",
+            "bytes": 2881894,
+            "start": 11.5,
+            "end": 76.20000000298023
+          },
+          {
+            "name": "http://localhost:4323/_astro/creation.a0tuZyAb.webp",
+            "bytes": 3125960,
+            "start": 11.700000002980232,
+            "end": 89.70000000298023
+          },
+          {
+            "name": "http://localhost:4323/_astro/curiosity.BQPutM2G.webp",
+            "bytes": 3259984,
+            "start": 11.700000002980232,
+            "end": 97.59999999403954
+          },
+          {
+            "name": "http://localhost:4323/_astro/ascent.Dbx4RM-B.webp",
+            "bytes": 2719746,
+            "start": 11.799999997019768,
+            "end": 85.59999999403954
+          },
+          {
+            "name": "http://localhost:4323/_astro/momentum.CRJcpdWg.webp",
+            "bytes": 2791882,
+            "start": 11.799999997019768,
+            "end": 91.59999999403954
+          },
+          {
+            "name": "http://localhost:4323/_astro/conversation.C5MTES1C.webp",
+            "bytes": 3627432,
+            "start": 11.899999991059303,
+            "end": 118.20000000298023
+          },
+          {
+            "name": "http://localhost:4323/_astro/index.astro_astro_type_script_index_0_lang.cIcLphb7.js",
+            "bytes": 117923,
+            "start": 11.899999991059303,
+            "end": 31.200000002980232
+          },
+          {
+            "name": "http://localhost:4323/_astro/manrope-latin-wght-normal.DHIcAJRg.woff2",
+            "bytes": 24836,
+            "start": 21.700000002980232,
+            "end": 35.5
+          },
+          {
+            "name": "http://localhost:4323/_astro/manrope-cyrillic-wght-normal.Dvxsihut.woff2",
+            "bytes": 14500,
+            "start": 45.70000000298023,
+            "end": 79.20000000298023
+          },
+          {
+            "name": "http://localhost:4323/_astro/manrope-latin-ext-wght-normal.Ch3YOpNY.woff2",
+            "bytes": 15120,
+            "start": 60.8999999910593,
+            "end": 83.20000000298023
+          }
+        ],
+        "overflow": false
+      },
+      "errors": []
+    }
+  ]
+}

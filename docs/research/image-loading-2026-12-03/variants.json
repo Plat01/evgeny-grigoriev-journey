@@ -1,0 +1,182 @@
+[
+  {
+    "name": "start",
+    "width": 960,
+    "height": 536,
+    "bytes": 81722
+  },
+  {
+    "name": "start",
+    "width": 1280,
+    "height": 714,
+    "bytes": 139308
+  },
+  {
+    "name": "start",
+    "width": 1664,
+    "height": 929,
+    "bytes": 223864
+  },
+  {
+    "name": "start",
+    "width": 2240,
+    "height": 1250,
+    "bytes": 369188
+  },
+  {
+    "name": "start",
+    "width": 2752,
+    "height": 1536,
+    "bytes": 609748
+  },
+  {
+    "name": "curiosity",
+    "width": 960,
+    "height": 536,
+    "bytes": 92490
+  },
+  {
+    "name": "curiosity",
+    "width": 1280,
+    "height": 714,
+    "bytes": 151634
+  },
+  {
+    "name": "curiosity",
+    "width": 1664,
+    "height": 929,
+    "bytes": 230430
+  },
+  {
+    "name": "curiosity",
+    "width": 2240,
+    "height": 1250,
+    "bytes": 355952
+  },
+  {
+    "name": "curiosity",
+    "width": 2752,
+    "height": 1536,
+    "bytes": 572580
+  },
+  {
+    "name": "creation",
+    "width": 960,
+    "height": 536,
+    "bytes": 86456
+  },
+  {
+    "name": "creation",
+    "width": 1280,
+    "height": 714,
+    "bytes": 142600
+  },
+  {
+    "name": "creation",
+    "width": 1664,
+    "height": 929,
+    "bytes": 216304
+  },
+  {
+    "name": "creation",
+    "width": 2240,
+    "height": 1250,
+    "bytes": 347288
+  },
+  {
+    "name": "creation",
+    "width": 2752,
+    "height": 1536,
+    "bytes": 561692
+  },
+  {
+    "name": "ascent",
+    "width": 960,
+    "height": 536,
+    "bytes": 77376
+  },
+  {
+    "name": "ascent",
+    "width": 1280,
+    "height": 714,
+    "bytes": 130820
+  },
+  {
+    "name": "ascent",
+    "width": 1664,
+    "height": 929,
+    "bytes": 208740
+  },
+  {
+    "name": "ascent",
+    "width": 2240,
+    "height": 1250,
+    "bytes": 340028
+  },
+  {
+    "name": "ascent",
+    "width": 2752,
+    "height": 1536,
+    "bytes": 562520
+  },
+  {
+    "name": "momentum",
+    "width": 960,
+    "height": 536,
+    "bytes": 78736
+  },
+  {
+    "name": "momentum",
+    "width": 1280,
+    "height": 714,
+    "bytes": 132102
+  },
+  {
+    "name": "momentum",
+    "width": 1664,
+    "height": 929,
+    "bytes": 207992
+  },
+  {
+    "name": "momentum",
+    "width": 2240,
+    "height": 1250,
+    "bytes": 340130
+  },
+  {
+    "name": "momentum",
+    "width": 2752,
+    "height": 1536,
+    "bytes": 548926
+  },
+  {
+    "name": "conversation",
+    "width": 960,
+    "height": 536,
+    "bytes": 103398
+  },
+  {
+    "name": "conversation",
+    "width": 1280,
+    "height": 714,
+    "bytes": 171390
+  },
+  {
+    "name": "conversation",
+    "width": 1664,
+    "height": 929,
+    "bytes": 269654
+  },
+  {
+    "name": "conversation",
+    "width": 2240,
+    "height": 1250,
+    "bytes": 425534
+  },
+  {
+    "name": "conversation",
+    "width": 2752,
+    "height": 1536,
+    "bytes": 696382
+  }
+]

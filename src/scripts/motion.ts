@@ -1,5 +1,6 @@
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { initSceneImages } from './scene-images';
 
 gsap.registerPlugin(ScrollTrigger);
 // Browser chrome changes the visible height on phones; pinned scenes must resize too.
@@ -14,6 +15,8 @@ export function initMotion(): () => void {
   const menu = document.querySelector<HTMLDetailsElement>('.chapter-menu');
   const media = gsap.matchMedia();
   let disposed = false;
+  const refresh = () => { if (!disposed) ScrollTrigger.refresh(); };
+  const images = initSceneImages(journey, refresh);
 
   media.add('(prefers-reduced-motion: no-preference) and (min-height: 560px)', () => {
     journey.classList.add('is-live');
@@ -21,15 +24,17 @@ export function initMotion(): () => void {
     document.documentElement.classList.add('journey-active');
     let current = -1;
     let navigation: gsap.core.Tween | undefined;
+    let navigationRequest = 0;
     const setCurrent = (index: number) => {
       if (index === current) return;
       current = index;
+      images.setCurrent(index);
       chapters.forEach((chapter, i) => { chapter.inert = i !== index; });
       dots.forEach((dot, i) => i === index ? dot.setAttribute('aria-current', 'step') : dot.removeAttribute('aria-current'));
     };
     gsap.set(chapters.slice(1), { autoAlpha: 0 });
     gsap.set(chapters.slice(1).flatMap(chapter => Array.from(chapter.querySelectorAll('.chapter-copy > *'))), { autoAlpha: 0 });
-    setCurrent(0);
+    setCurrent(Math.max(0, chapters.findIndex(chapter => `#${chapter.id}` === location.hash)));
     const timeline = gsap.timeline({
       defaults: { ease: 'none' },
       scrollTrigger: {
@@ -41,7 +46,10 @@ export function initMotion(): () => void {
         invalidateOnRefresh: true,
         onRefresh: self => setCurrent(Math.min(chapters.length - 1, Math.round(self.progress * (chapters.length - 1)))),
       },
-      onUpdate: () => setCurrent(Math.min(chapters.length - 1, Math.round(timeline.time()))),
+      onUpdate: () => {
+        images.showAt(timeline.time());
+        setCurrent(Math.min(chapters.length - 1, Math.round(timeline.time())));
+      },
     });
     chapters.forEach((chapter, i) => {
       timeline.addLabel(chapter.id, i);
@@ -62,19 +70,28 @@ export function initMotion(): () => void {
       if (!trigger) return;
       navigation?.kill();
       const target = Math.max(0, Math.min(chapters.length - 1, index));
-      const position = trigger.start + target / (chapters.length - 1) * (trigger.end - trigger.start);
-      const scroll = { value: window.scrollY };
-      navigation = gsap.to(scroll, {
-        value: position, duration: .9, ease: 'power2.inOut',
-        onUpdate: () => window.scrollTo(0, scroll.value),
-        onComplete: () => {
-          history.replaceState(null, '', `#${chapters[target].id}`);
-          if (focus) {
-            const heading = chapters[target].querySelector<HTMLElement>('h1, h2');
-            heading?.setAttribute('tabindex', '-1');
-            heading?.focus({ preventScroll: true });
-          }
-        },
+      const request = ++navigationRequest;
+      // Request the selected chapter first, then decode every layer crossed by the tween.
+      // This keeps a cold-cache jump from animating through empty illustrations.
+      const ready = [images.ensure(target)];
+      const from = Math.floor(timeline.time());
+      for (let i = Math.min(from, target); i <= Math.max(Math.ceil(timeline.time()), target); i++) ready.push(images.ensure(i));
+      void Promise.all(ready).then(() => {
+        if (disposed || request !== navigationRequest) return;
+        const position = trigger.start + target / (chapters.length - 1) * (trigger.end - trigger.start);
+        const scroll = { value: window.scrollY };
+        navigation = gsap.to(scroll, {
+          value: position, duration: .9, ease: 'power2.inOut',
+          onUpdate: () => window.scrollTo(0, scroll.value),
+          onComplete: () => {
+            history.replaceState(null, '', `#${chapters[target].id}`);
+            if (focus) {
+              const heading = chapters[target].querySelector<HTMLElement>('h1, h2');
+              heading?.setAttribute('tabindex', '-1');
+              heading?.focus({ preventScroll: true });
+            }
+          },
+        });
       });
     };
     const onAnchor = (event: MouseEvent) => {
@@ -92,7 +109,7 @@ export function initMotion(): () => void {
       const destinations: Record<string, number> = { ArrowDown: current + 1, PageDown: current + 1, ArrowUp: current - 1, PageUp: current - 1, Home: 0, End: chapters.length - 1 };
       if (event.key in destinations) { event.preventDefault(); go(destinations[event.key]); }
     };
-    const stopNavigation = () => navigation?.kill();
+    const stopNavigation = () => { navigationRequest++; navigation?.kill(); };
     let swipe: { id: number; x: number; y: number; started: number; horizontal: boolean } | undefined;
     const cancelSwipe = () => { swipe = undefined; };
     const onTouchStart = (event: TouchEvent) => {
@@ -132,6 +149,11 @@ export function initMotion(): () => void {
       if (target >= 0 && target < chapters.length) go(target);
     };
     const onMenuKey = (event: KeyboardEvent) => { if (event.key === 'Escape' && menu?.open) { menu.open = false; menu.querySelector('summary')?.focus(); } };
+    const onHash = () => {
+      const index = chapters.findIndex(chapter => `#${chapter.id}` === location.hash);
+      if (index >= 0) go(index);
+    };
+    window.addEventListener('hashchange', onHash);
     document.addEventListener('click', onAnchor);
     document.addEventListener('keydown', onKey);
     document.addEventListener('keydown', onMenuKey);
@@ -154,11 +176,12 @@ export function initMotion(): () => void {
       }
     });
     return () => {
-      navigation?.kill();
+      stopNavigation();
       journey.classList.remove('is-live');
       journey.classList.add('is-rest');
       document.documentElement.classList.remove('journey-active');
       chapters.forEach(chapter => { chapter.inert = false; });
+      window.removeEventListener('hashchange', onHash);
       document.removeEventListener('click', onAnchor);
       document.removeEventListener('keydown', onKey);
       document.removeEventListener('keydown', onMenuKey);
@@ -170,12 +193,8 @@ export function initMotion(): () => void {
       stage.removeEventListener('touchcancel', cancelSwipe);
     };
   }, journey);
-  const refresh = () => { if (!disposed) ScrollTrigger.refresh(); };
-  void Promise.all([
-    document.fonts.ready,
-    ...Array.from(journey.querySelectorAll('img')).map(img => img.decode().catch(() => {})),
-  ]).then(refresh);
-  const cleanup = () => { disposed = true; media.revert(); };
+  void document.fonts.ready.then(refresh);
+  const cleanup = () => { disposed = true; images.cleanup(); media.revert(); };
   document.addEventListener('astro:before-swap', cleanup, { once: true });
   if (import.meta.hot) import.meta.hot.dispose(cleanup);
   return cleanup;

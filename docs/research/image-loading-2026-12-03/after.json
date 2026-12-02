@@ -1,0 +1,865 @@
+{
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/158.0.8127.88",
+    "revision": "@0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "jsVersion": "15.8.62.31"
+  },
+  "phase": "after",
+  "url": "http://localhost:4335/evgeny-grigoriev-journey/",
+  "results": [
+    {
+      "width": 390,
+      "height": 844,
+      "dsf": 1,
+      "requests": [
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/eg-logo.Cg4eueYp.svg",
+          "priority": "Medium",
+          "time": 101498.310291
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo.DOvHyew_.webp",
+          "priority": "Medium",
+          "time": 101498.310344
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/rosseti.DcyxXGze.webp",
+          "priority": "Medium",
+          "time": 101498.31041
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/tetra-trans.CQj1540K.webp",
+          "priority": "Medium",
+          "time": 101498.310446
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo-school.BKa4N0sj.webp",
+          "priority": "Medium",
+          "time": 101498.310476
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-960.BlOSgjpF.webp",
+          "priority": "High",
+          "time": 101498.310521
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-960.jMGB19PG.webp",
+          "priority": "Low",
+          "time": 101498.465198
+        }
+      ],
+      "state": {
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 1,
+        "documentBytes": 25092,
+        "images": [
+          {
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-960.BlOSgjpF.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 810,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-960.jMGB19PG.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 810,
+            "loaded": true
+          }
+        ],
+        "resources": [
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/eg-logo.Ck0Pr1-g.css",
+            "bytes": 15889,
+            "start": 12.799999997019768,
+            "end": 17.5
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/eg-logo.Cg4eueYp.svg",
+            "bytes": 2471,
+            "start": 13,
+            "end": 18.900000005960464
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/rosseti.DcyxXGze.webp",
+            "bytes": 6502,
+            "start": 13.100000008940697,
+            "end": 21.400000005960464
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo.DOvHyew_.webp",
+            "bytes": 5662,
+            "start": 13.100000008940697,
+            "end": 20.799999997019768
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo-school.BKa4N0sj.webp",
+            "bytes": 14976,
+            "start": 13.100000008940697,
+            "end": 25
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/tetra-trans.CQj1540K.webp",
+            "bytes": 6276,
+            "start": 13.100000008940697,
+            "end": 24.700000002980232
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-960.BlOSgjpF.webp",
+            "bytes": 81722,
+            "start": 13.200000002980232,
+            "end": 18.299999997019768
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/index.astro_astro_type_script_index_0_lang.B--vdlr1.js",
+            "bytes": 119756,
+            "start": 13.5,
+            "end": 21.100000008940697
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/manrope-latin-wght-normal.DHIcAJRg.woff2",
+            "bytes": 24836,
+            "start": 34.79999999701977,
+            "end": 37.29999999701977
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/manrope-cyrillic-wght-normal.Dvxsihut.woff2",
+            "bytes": 14500,
+            "start": 47.900000005960464,
+            "end": 50.5
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/manrope-latin-ext-wght-normal.Ch3YOpNY.woff2",
+            "bytes": 15120,
+            "start": 53.400000005960464,
+            "end": 55.79999999701977
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-960.jMGB19PG.webp",
+            "bytes": 92490,
+            "start": 168,
+            "end": 171.6000000089407
+          }
+        ],
+        "overflow": false
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "dsf": 2,
+      "requests": [
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/eg-logo.Cg4eueYp.svg",
+          "priority": "Medium",
+          "time": 101500.363174
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo.DOvHyew_.webp",
+          "priority": "Medium",
+          "time": 101500.363732
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/rosseti.DcyxXGze.webp",
+          "priority": "Medium",
+          "time": 101500.364238
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/tetra-trans.CQj1540K.webp",
+          "priority": "Medium",
+          "time": 101500.364352
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo-school.BKa4N0sj.webp",
+          "priority": "Medium",
+          "time": 101500.364419
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp",
+          "priority": "High",
+          "time": 101500.364473
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp",
+          "priority": "Low",
+          "time": 101500.497249
+        }
+      ],
+      "state": {
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 2,
+        "documentBytes": 25092,
+        "images": [
+          {
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 810,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 810,
+            "loaded": true
+          }
+        ],
+        "resources": [
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/eg-logo.Ck0Pr1-g.css",
+            "bytes": 15889,
+            "start": 20.5,
+            "end": 29.5
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/eg-logo.Cg4eueYp.svg",
+            "bytes": 2471,
+            "start": 21.900000005960464,
+            "end": 33.400000005960464
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo.DOvHyew_.webp",
+            "bytes": 5662,
+            "start": 22.5,
+            "end": 39.29999999701977
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/rosseti.DcyxXGze.webp",
+            "bytes": 6502,
+            "start": 23,
+            "end": 45.29999999701977
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp",
+            "bytes": 223864,
+            "start": 23.100000008940697,
+            "end": 45
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/tetra-trans.CQj1540K.webp",
+            "bytes": 6276,
+            "start": 23.100000008940697,
+            "end": 45.5
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo-school.BKa4N0sj.webp",
+            "bytes": 14976,
+            "start": 23.100000008940697,
+            "end": 45.79999999701977
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/index.astro_astro_type_script_index_0_lang.B--vdlr1.js",
+            "bytes": 119756,
+            "start": 23.700000002980232,
+            "end": 38.20000000298023
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/manrope-latin-wght-normal.DHIcAJRg.woff2",
+            "bytes": 24836,
+            "start": 50.20000000298023,
+            "end": 55.5
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/manrope-cyrillic-wght-normal.Dvxsihut.woff2",
+            "bytes": 14500,
+            "start": 59.900000005960464,
+            "end": 62.1000000089407
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/manrope-latin-ext-wght-normal.Ch3YOpNY.woff2",
+            "bytes": 15120,
+            "start": 64.40000000596046,
+            "end": 66.5
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp",
+            "bytes": 230430,
+            "start": 156,
+            "end": 159.29999999701977
+          }
+        ],
+        "overflow": false
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "dsf": 3,
+      "requests": [
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/eg-logo.Cg4eueYp.svg",
+          "priority": "Medium",
+          "time": 101502.385125
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo.DOvHyew_.webp",
+          "priority": "Medium",
+          "time": 101502.385241
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/rosseti.DcyxXGze.webp",
+          "priority": "Medium",
+          "time": 101502.38533
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/tetra-trans.CQj1540K.webp",
+          "priority": "Medium",
+          "time": 101502.385376
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo-school.BKa4N0sj.webp",
+          "priority": "Medium",
+          "time": 101502.385412
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-2752.CydBDtf7.webp",
+          "priority": "High",
+          "time": 101502.385448
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-2752.6LUEJBEx.webp",
+          "priority": "Low",
+          "time": 101502.52734
+        }
+      ],
+      "state": {
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 3,
+        "documentBytes": 25092,
+        "images": [
+          {
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-2752.CydBDtf7.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 810,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-2752.6LUEJBEx.webp",
+            "width": 810.234375,
+            "layoutWidth": 810,
+            "naturalWidth": 810,
+            "loaded": true
+          }
+        ],
+        "resources": [
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/eg-logo.Ck0Pr1-g.css",
+            "bytes": 15889,
+            "start": 14.799999997019768,
+            "end": 20.5
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/eg-logo.Cg4eueYp.svg",
+            "bytes": 2471,
+            "start": 15.099999994039536,
+            "end": 25.099999994039536
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo.DOvHyew_.webp",
+            "bytes": 5662,
+            "start": 15.299999997019768,
+            "end": 32
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/tetra-trans.CQj1540K.webp",
+            "bytes": 6276,
+            "start": 15.299999997019768,
+            "end": 29.799999997019768
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/rosseti.DcyxXGze.webp",
+            "bytes": 6502,
+            "start": 15.299999997019768,
+            "end": 32.599999994039536
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo-school.BKa4N0sj.webp",
+            "bytes": 14976,
+            "start": 15.400000005960464,
+            "end": 37.5
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-2752.CydBDtf7.webp",
+            "bytes": 609748,
+            "start": 15.5,
+            "end": 38.20000000298023
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/index.astro_astro_type_script_index_0_lang.B--vdlr1.js",
+            "bytes": 119756,
+            "start": 15.700000002980232,
+            "end": 33.599999994039536
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/manrope-latin-wght-normal.DHIcAJRg.woff2",
+            "bytes": 24836,
+            "start": 28.400000005960464,
+            "end": 35.29999999701977
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/manrope-cyrillic-wght-normal.Dvxsihut.woff2",
+            "bytes": 14500,
+            "start": 41.20000000298023,
+            "end": 43
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/manrope-latin-ext-wght-normal.Ch3YOpNY.woff2",
+            "bytes": 15120,
+            "start": 45.099999994039536,
+            "end": 46.79999999701977
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-2752.6LUEJBEx.webp",
+            "bytes": 572580,
+            "start": 157.40000000596046,
+            "end": 163.5
+          }
+        ],
+        "overflow": false
+      },
+      "errors": []
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "dsf": 1,
+      "requests": [
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/eg-logo.Cg4eueYp.svg",
+          "priority": "Medium",
+          "time": 101504.38259
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo.DOvHyew_.webp",
+          "priority": "Medium",
+          "time": 101504.382694
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/rosseti.DcyxXGze.webp",
+          "priority": "Medium",
+          "time": 101504.382753
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/tetra-trans.CQj1540K.webp",
+          "priority": "Medium",
+          "time": 101504.382821
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo-school.BKa4N0sj.webp",
+          "priority": "Medium",
+          "time": 101504.382868
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1280.ChBTPdCL.webp",
+          "priority": "High",
+          "time": 101504.3829
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1280.B30PNmLT.webp",
+          "priority": "Low",
+          "time": 101504.516444
+        }
+      ],
+      "state": {
+        "viewport": [
+          1366,
+          768
+        ],
+        "dpr": 1,
+        "documentBytes": 25092,
+        "images": [
+          {
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1280.ChBTPdCL.webp",
+            "width": 1188.40625,
+            "layoutWidth": 1188,
+            "naturalWidth": 1188,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1280.B30PNmLT.webp",
+            "width": 1188.40625,
+            "layoutWidth": 1188,
+            "naturalWidth": 1188,
+            "loaded": true
+          }
+        ],
+        "resources": [
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/eg-logo.Ck0Pr1-g.css",
+            "bytes": 15889,
+            "start": 13.299999997019768,
+            "end": 20.900000005960464
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/eg-logo.Cg4eueYp.svg",
+            "bytes": 2471,
+            "start": 13.599999994039536,
+            "end": 27.900000005960464
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo.DOvHyew_.webp",
+            "bytes": 5662,
+            "start": 13.700000002980232,
+            "end": 34.099999994039536
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/rosseti.DcyxXGze.webp",
+            "bytes": 6502,
+            "start": 13.799999997019768,
+            "end": 34.400000005960464
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/tetra-trans.CQj1540K.webp",
+            "bytes": 6276,
+            "start": 13.799999997019768,
+            "end": 34.599999994039536
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo-school.BKa4N0sj.webp",
+            "bytes": 14976,
+            "start": 13.900000005960464,
+            "end": 36.79999999701977
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1280.ChBTPdCL.webp",
+            "bytes": 139308,
+            "start": 14,
+            "end": 33.599999994039536
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/index.astro_astro_type_script_index_0_lang.B--vdlr1.js",
+            "bytes": 119756,
+            "start": 14.200000002980232,
+            "end": 28.900000005960464
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/manrope-latin-wght-normal.DHIcAJRg.woff2",
+            "bytes": 24836,
+            "start": 36.599999994039536,
+            "end": 39.900000005960464
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/manrope-cyrillic-wght-normal.Dvxsihut.woff2",
+            "bytes": 14500,
+            "start": 44,
+            "end": 46
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/manrope-latin-ext-wght-normal.Ch3YOpNY.woff2",
+            "bytes": 15120,
+            "start": 47.29999999701977,
+            "end": 49.099999994039536
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1280.B30PNmLT.webp",
+            "bytes": 151634,
+            "start": 147.5,
+            "end": 150.59999999403954
+          }
+        ],
+        "overflow": false
+      },
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "dsf": 1,
+      "requests": [
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/eg-logo.Cg4eueYp.svg",
+          "priority": "Medium",
+          "time": 101506.390375
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo.DOvHyew_.webp",
+          "priority": "Medium",
+          "time": 101506.390485
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/rosseti.DcyxXGze.webp",
+          "priority": "Medium",
+          "time": 101506.390581
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/tetra-trans.CQj1540K.webp",
+          "priority": "Medium",
+          "time": 101506.390639
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo-school.BKa4N0sj.webp",
+          "priority": "Medium",
+          "time": 101506.390693
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp",
+          "priority": "High",
+          "time": 101506.390732
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp",
+          "priority": "Low",
+          "time": 101506.524561
+        }
+      ],
+      "state": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "dpr": 1,
+        "documentBytes": 25092,
+        "images": [
+          {
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp",
+            "width": 1536,
+            "layoutWidth": 1536,
+            "naturalWidth": 1535,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp",
+            "width": 1536,
+            "layoutWidth": 1536,
+            "naturalWidth": 1535,
+            "loaded": true
+          }
+        ],
+        "resources": [
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/eg-logo.Ck0Pr1-g.css",
+            "bytes": 15889,
+            "start": 9,
+            "end": 13.300000011920929
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/eg-logo.Cg4eueYp.svg",
+            "bytes": 2471,
+            "start": 9.300000011920929,
+            "end": 17.5
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo.DOvHyew_.webp",
+            "bytes": 5662,
+            "start": 9.400000005960464,
+            "end": 20.600000008940697
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/rosseti.DcyxXGze.webp",
+            "bytes": 6502,
+            "start": 9.5,
+            "end": 28.30000001192093
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp",
+            "bytes": 223864,
+            "start": 9.600000008940697,
+            "end": 24.100000008940697
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo-school.BKa4N0sj.webp",
+            "bytes": 14976,
+            "start": 9.600000008940697,
+            "end": 29.700000002980232
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/tetra-trans.CQj1540K.webp",
+            "bytes": 6276,
+            "start": 9.600000008940697,
+            "end": 31.5
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/index.astro_astro_type_script_index_0_lang.B--vdlr1.js",
+            "bytes": 119756,
+            "start": 10,
+            "end": 21
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/manrope-latin-wght-normal.DHIcAJRg.woff2",
+            "bytes": 24836,
+            "start": 32.80000001192093,
+            "end": 35.1000000089407
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/manrope-cyrillic-wght-normal.Dvxsihut.woff2",
+            "bytes": 14500,
+            "start": 42.1000000089407,
+            "end": 44.400000005960464
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/manrope-latin-ext-wght-normal.Ch3YOpNY.woff2",
+            "bytes": 15120,
+            "start": 45.20000000298023,
+            "end": 47.70000000298023
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp",
+            "bytes": 230430,
+            "start": 143.5,
+            "end": 148
+          }
+        ],
+        "overflow": false
+      },
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "dsf": 2,
+      "requests": [
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/eg-logo.Cg4eueYp.svg",
+          "priority": "Medium",
+          "time": 101508.392285
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo.DOvHyew_.webp",
+          "priority": "Medium",
+          "time": 101508.392445
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/rosseti.DcyxXGze.webp",
+          "priority": "Medium",
+          "time": 101508.392536
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/tetra-trans.CQj1540K.webp",
+          "priority": "Medium",
+          "time": 101508.392595
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo-school.BKa4N0sj.webp",
+          "priority": "Medium",
+          "time": 101508.392634
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-2752.CydBDtf7.webp",
+          "priority": "High",
+          "time": 101508.392676
+        },
+        {
+          "url": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-2752.6LUEJBEx.webp",
+          "priority": "Low",
+          "time": 101508.531674
+        }
+      ],
+      "state": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "dpr": 2,
+        "documentBytes": 25092,
+        "images": [
+          {
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-2752.CydBDtf7.webp",
+            "width": 1536,
+            "layoutWidth": 1536,
+            "naturalWidth": 1536,
+            "loaded": true
+          },
+          {
+            "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-2752.6LUEJBEx.webp",
+            "width": 1536,
+            "layoutWidth": 1536,
+            "naturalWidth": 1536,
+            "loaded": true
+          }
+        ],
+        "resources": [
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/eg-logo.Ck0Pr1-g.css",
+            "bytes": 15889,
+            "start": 8.599999994039536,
+            "end": 12.199999988079071
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/eg-logo.Cg4eueYp.svg",
+            "bytes": 2471,
+            "start": 8.899999991059303,
+            "end": 14.199999988079071
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo.DOvHyew_.webp",
+            "bytes": 5662,
+            "start": 9.099999994039536,
+            "end": 19.19999998807907
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/rosseti.DcyxXGze.webp",
+            "bytes": 6502,
+            "start": 9.099999994039536,
+            "end": 25.5
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/skolkovo-school.BKa4N0sj.webp",
+            "bytes": 14976,
+            "start": 9.199999988079071,
+            "end": 26.599999994039536
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/tetra-trans.CQj1540K.webp",
+            "bytes": 6276,
+            "start": 9.199999988079071,
+            "end": 26.399999991059303
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-2752.CydBDtf7.webp",
+            "bytes": 609748,
+            "start": 9.299999997019768,
+            "end": 26.099999994039536
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/index.astro_astro_type_script_index_0_lang.B--vdlr1.js",
+            "bytes": 119756,
+            "start": 9.599999994039536,
+            "end": 20.299999997019768
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/manrope-latin-wght-normal.DHIcAJRg.woff2",
+            "bytes": 24836,
+            "start": 28.69999998807907,
+            "end": 31.399999991059303
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/manrope-cyrillic-wght-normal.Dvxsihut.woff2",
+            "bytes": 14500,
+            "start": 38.099999994039536,
+            "end": 40.5
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/manrope-latin-ext-wght-normal.Ch3YOpNY.woff2",
+            "bytes": 15120,
+            "start": 43.099999994039536,
+            "end": 45.099999994039536
+          },
+          {
+            "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-2752.6LUEJBEx.webp",
+            "bytes": 572580,
+            "start": 148.29999999701977,
+            "end": 153.8999999910593
+          }
+        ],
+        "overflow": false
+      },
+      "errors": []
+    }
+  ]
+}

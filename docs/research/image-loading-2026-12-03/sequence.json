@@ -1,0 +1,82 @@
+[
+  {
+    "test": "slow-network-order-overlap-target",
+    "initial": [
+      {
+        "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp",
+        "start": 106.70000000298023,
+        "end": 1490.6000000089407
+      },
+      {
+        "name": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp",
+        "start": 1512.800000011921,
+        "end": 2252.800000011921
+      }
+    ],
+    "sequential": true,
+    "overlap": [
+      {
+        "id": "start",
+        "opacity": "0.7107",
+        "loaded": true
+      },
+      {
+        "id": "curiosity",
+        "opacity": "0.2893",
+        "loaded": true
+      }
+    ],
+    "immediate": {
+      "requested": true,
+      "resources": []
+    },
+    "end": {
+      "hash": "#conversation",
+      "current": "#conversation",
+      "loaded": true,
+      "requestDelayMs": 0.8999999910593033
+    },
+    "errors": []
+  },
+  {
+    "test": "no-js-fallbacks",
+    "direct": {
+      "hash": "#momentum",
+      "top": -0.40625,
+      "live": false
+    },
+    "fallbacks": [
+      {
+        "id": "start",
+        "loaded": true,
+        "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/start-1664.BEI8IhBk.webp"
+      },
+      {
+        "id": "curiosity",
+        "loaded": true,
+        "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/curiosity-1664.jhKuPnMd.webp"
+      },
+      {
+        "id": "creation",
+        "loaded": true,
+        "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/creation-1664.CxIcsLKl.webp"
+      },
+      {
+        "id": "ascent",
+        "loaded": true,
+        "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/ascent-1664.7VXeGzQY.webp"
+      },
+      {
+        "id": "momentum",
+        "loaded": true,
+        "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/momentum-1664.Dd9JFI4z.webp"
+      },
+      {
+        "id": "conversation",
+        "loaded": true,
+        "src": "http://localhost:4335/evgeny-grigoriev-journey/_astro/conversation-1664.tsn4OXEm.webp"
+      }
+    ],
+    "errors": []
+  }
+]
