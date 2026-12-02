@@ -147,7 +147,7 @@ html.journey-active .site-header { position: fixed; }
   .organization-logo--school { width: 74px; }
   .channel-subscribe { grid-column: 2; grid-row: 1; justify-self: end; align-self: center; max-width: 100%; padding-block: 8px; padding-inline-start: 20px; font-size: 12px; }
   .chapter { min-height: max(760px, 100svh); padding: 128px var(--gutter) calc(54svh + 72px); align-items: flex-start; }
-  .chapter-copy { width: 100%; }
+  .chapter-copy { top: 30px; width: 100%; }
   .chapter-text { font-size: var(--type-body); line-height: 1.4; margin-top: 20px; max-width: 44ch; }
   .chapter-text + .chapter-text { margin-top: 12px; }
   .chapter--curiosity .chapter-text, .chapter--creation .chapter-text, .chapter--momentum .chapter-text { font-size: var(--type-body); line-height: 1.35; }
